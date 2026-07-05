@@ -1,0 +1,114 @@
+TITANIC DATA ANALYSIS REPORT
+============================================================
+
+1. DATASET OVERVIEW
+----------------------------------------
+Total Passengers: 891
+Total Columns: 15
+Columns:
+ - PassengerId
+ - Survived
+ - Pclass
+ - Name
+ - Sex
+ - Age
+ - SibSp
+ - Parch
+ - Ticket
+ - Fare
+ - Cabin
+ - Embarked
+ - FamilySize
+ - FarePerPerson
+ - IsChild
+
+2. MISSING VALUES ANALYSIS
+----------------------------------------
+PassengerId: 0 missing values
+Survived: 0 missing values
+Pclass: 0 missing values
+Name: 0 missing values
+Sex: 0 missing values
+Age: 0 missing values
+SibSp: 0 missing values
+Parch: 0 missing values
+Ticket: 0 missing values
+Fare: 0 missing values
+Cabin: 687 missing values
+Embarked: 2 missing values
+FamilySize: 0 missing values
+FarePerPerson: 0 missing values
+IsChild: 0 missing values
+
+Handling Strategy:
+- Age filled using median per passenger class
+- Fare zero values replaced with median fare
+- Cabin has many missing values (ignored)
+
+3. FEATURE ENGINEERING
+----------------------------------------
+New Features Created:
+1. FamilySize = SibSp + Parch + 1
+2. FarePerPerson = Fare / FamilySize
+3. IsChild = 1 if Age < 12 else 0
+
+Average Family Size: 1.904601571268238
+Average Fare Per Person: 20.15971181225434
+
+4. SURVIVAL ANALYSIS
+----------------------------------------
+Overall Survival Rate: 0.3838383838383838
+
+Female Survival Rate: 0.7420382165605095
+Male Survival Rate: 0.18890814558058924
+
+Child Survival Rate: 0.5735294117647058
+Adult Survival Rate: 0.36816524908869985
+
+Women & Children Survival Rate: 0.7228571428571429
+Others Survival Rate: 0.1645101663585952
+
+5. PASSENGER CLASS ANALYSIS
+----------------------------------------
+Pclass 1 Survival Rate: 0.6296296296296297
+Pclass 2 Survival Rate: 0.47282608695652173
+Pclass 3 Survival Rate: 0.24236252545824846
+
+6. STATISTICAL SUMMARY
+----------------------------------------
+Average Age: 29.06640852974186
+Median Age: 26.0
+Min Age: 0.42
+Max Age: 80.0
+
+Average Fare: 32.44754466891134
+Median Fare: 14.4542
+Min Fare: 4.0125
+Max Fare: 512.3292
+
+7. FUNCTIONAL PROGRAMMING RESULTS
+----------------------------------------
+Total Fare Collected: 28910.7623
+Median Fare: 14.4542
+Number of Fares above Median: 444
+
+8. KEY INSIGHTS
+----------------------------------------
+1. Women had significantly higher survival rate than men.
+2. Children were prioritized during rescue operations.
+3. First-class passengers had better survival chances.
+4. Higher fare is associated with higher survival probability.
+5. Family size has moderate impact on survival.
+6. Missing data handling improved dataset quality.
+7. Socio-economic status influenced survival.
+8. Passengers traveling alone had different survival trends.
+
+9. CONCLUSION
+----------------------------------------
+The Titanic dataset analysis reveals that survival was not random.
+Factors such as gender, age, and passenger class played a major role.
+Women and children were given priority, leading to higher survival rates.
+Passengers from higher classes had better access to lifeboats.
+Proper data preprocessing and feature engineering helped in better insights.
+This analysis demonstrates how data science techniques can uncover patterns.
+
